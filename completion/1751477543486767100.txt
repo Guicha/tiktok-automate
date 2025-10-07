@@ -1,0 +1,13 @@
+[header]fond=fonds/video_minecraft1.mp4
+¤voix=h
+¤description=:///
+¤hashtags_pre=True
+¤hashtags=[header]
+
+Today was my 35th birthday. And I have spent the last couple weeks trying to get friends or family to do something with me. Most said they were busy that day, but a couple said they would come over.
+
+Well today came and nobody showed up. My texts either went unanswered or a "Sorry, but i made plans for something else. Happy Birthday though." Even my dad told me he couldn't come over. Why? Because he had a suprise birthday party to go to for someone he hadn't seen since college.
+
+So I ended up spending the day with my dog, like most days. And seeing that I got more Happy Birthday texts from companies than people I've know for 30 years.
+
+For me, today was simply "My Birthday" 
